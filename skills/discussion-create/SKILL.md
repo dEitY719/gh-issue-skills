@@ -64,8 +64,7 @@ requirement F-3 + F-4 (issue dEitY719/dotfiles#617) — never disable without a 
 
 ## Step 3: Draft the Discussion Body
 
-Use the body skeleton in
-[`references/rfc-template.md`](references/rfc-template.md), in the
+Use the body skeleton in [`references/rfc-template.md`](references/rfc-template.md), in the
 conversation language. **Do NOT over-compress** — preserve file paths,
 outputs, decisions, trade-offs, and the discussion log (a 200-line RFC is
 fine). For non-`Ideas` categories, swap per that file's "Category variants".

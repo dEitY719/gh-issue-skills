@@ -82,8 +82,7 @@ GH_HOST=<host> gh api "repos/<repo>/issues/<issue>/comments" --paginate | jq -s 
     bash "<skill-dir>/lib/reply-gate.sh" <login> <me> --apply <host> <repo> <issue>
 ```
 
-`pass=*` → `review-passed`; `hold=un*` → `review-blocked`; no trusted review →
-no label. Soft: a `[WARN]` never fails the run.
+`pass=*` → `review-passed`; `hold=un*` → `review-blocked`; no trusted review → no label. Soft: a `[WARN]` never fails the run.
 
 ## Step 9: Report
 
