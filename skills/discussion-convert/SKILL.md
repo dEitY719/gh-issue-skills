@@ -5,6 +5,7 @@ description: >-
   close it. Idempotent. Use for /gh-issue:discussion-convert,
   "Discussion #N 이슈로 승격", "convert this RFC". Does not author Discussions
   (gh-issue:discussion-create).
+disable-model-invocation: true
 license: MIT
 allowed-tools: Bash, Read, Grep
 compatibility:

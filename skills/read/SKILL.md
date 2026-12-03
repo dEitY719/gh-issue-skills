@@ -5,6 +5,7 @@ description: >-
   never mutates. Use for /gh-issue:read, "이슈 #N 읽고 정리해줘",
   "#16 요약". Not an implementer (gh-issue:implement) nor a protocol runner
   (gh-issue:proceed).
+disable-model-invocation: true
 license: MIT
 allowed-tools: Bash, Read, Grep
 compatibility:
