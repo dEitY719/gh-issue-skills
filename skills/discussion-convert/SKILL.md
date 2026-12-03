@@ -39,8 +39,7 @@ idempotent (Step 4). Reuses `gh_discussion.sh` with [[gh-issue:discussion-create
 ## Options
 
 Arguments (`<discussion-number>`, `[remote]`, the four `--no-*` skip flags,
-`--force-category`, `-h`/`--help`/`help`) →
-[`references/options.md`](references/options.md).
+`--force-category`, `-h`/`--help`/`help`) → [`references/options.md`](references/options.md).
 
 ## Step 1: Detect Repo Context
 
