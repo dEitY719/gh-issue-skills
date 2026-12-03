@@ -5,6 +5,7 @@ description: >-
   the accepted ones, and reply to each. Use for /gh-issue:issue-reply,
   "이슈 리뷰 코멘트 처리해", "issue-review-all 결과 반영". PRs go to
   gh-pr:reply; never edits code.
+disable-model-invocation: true
 license: MIT
 allowed-tools: Bash, Read, Edit, Write, Grep, Glob
 compatibility:

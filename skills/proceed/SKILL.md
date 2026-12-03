@@ -5,6 +5,7 @@ description: >-
   strict schema validation, safety-gated writes. Use for /gh-issue:proceed,
   "이 지시 이슈 끝까지 수행해", "proceed #81". Not a code implementer
   (gh-issue:implement).
+disable-model-invocation: true
 license: MIT
 allowed-tools: Bash, Read, Grep, Glob, Edit, Write, Skill, TaskCreate, TaskUpdate, TaskList
 compatibility:

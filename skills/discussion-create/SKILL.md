@@ -5,6 +5,7 @@ description: >-
   Use for /gh-issue:discussion-create, "이 대화 RFC 로 등록",
   "깃허브 디스커션으로 남겨". Refuses a decided to-do — that is gh-issue:issue-create.
   Options: references/options.md.
+disable-model-invocation: true
 license: MIT
 allowed-tools: Bash, Read, Grep
 compatibility:

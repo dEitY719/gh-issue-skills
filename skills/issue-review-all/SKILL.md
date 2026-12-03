@@ -6,6 +6,7 @@ description: >-
   for /gh-issue:issue-review-all (legacy /gh-issue:review-all),
   "이슈 다중 리뷰", "구현 전에 이슈 리뷰 돌려". PRs go to
   gh-verify:review-all; never edits the issue.
+disable-model-invocation: true
 license: MIT
 allowed-tools: Bash, Read, Grep
 compatibility:
